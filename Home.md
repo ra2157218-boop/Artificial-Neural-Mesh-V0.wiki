@@ -418,7 +418,7 @@ math_queries = json.load(open(hf_hub_download(
 
 ## License
 
-MIT License - See [LICENSE](https://github.com/ra2157218-boop/Artificial-Neural-Mesh-V0/LICENSE) for details.
+MIT License - See [LICENSE](https://github.com/ra2157218-boop/Artificial-Neural-Mesh-V0/blob/main/LICENSE) for details.
 
 ---
 
