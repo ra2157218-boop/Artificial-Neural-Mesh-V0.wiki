@@ -1,7 +1,13 @@
-# ANM Wiki - Overview
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ra2157218-boop/Artificial-Neural-Mesh-V0/main/docs/ANM-White-Logo.png" alt="ANM Logo" width="400">
+</p>
 
-> **Artificial Neural Mesh (ANM) V0-OpenSource**
-> A Multi-Agent AI System with Web-of-Thought Reasoning
+<h1 align="center">ANM Wiki - Overview</h1>
+
+<p align="center">
+  <b>Artificial Neural Mesh (ANM) V0-OpenSource</b><br>
+  <i>A Multi-Agent AI System with Web-of-Thought Reasoning</i>
+</p>
 
 ---
 
