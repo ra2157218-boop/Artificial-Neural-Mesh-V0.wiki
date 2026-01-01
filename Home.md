@@ -25,6 +25,7 @@
 10. [Research Mode](#research-mode)
 11. [Models & Requirements](#models--requirements)
 12. [Benchmarks](#benchmarks)
+13. [Benchmark Dataset](#benchmark-dataset)
 
 ---
 
@@ -369,11 +370,49 @@ Models are automatically downloaded from HuggingFace on first run.
 
 ---
 
+## Benchmark Dataset
+
+> **Official benchmark results and WoT traces are available on HuggingFace. This is the authoritative source for ANM performance metrics.**
+
+<p align="center">
+  <a href="https://huggingface.co/datasets/Abd0r/anm-v0-benchmark">
+    <img src="https://img.shields.io/badge/Dataset-Abd0r/anm--v0--benchmark-FFE066?style=for-the-badge&logo=huggingface" alt="HuggingFace Dataset">
+  </a>
+</p>
+
+The dataset includes:
+- **14 benchmark queries** across 9 domains (Math, Physics, Code, Chemistry, Biology, General, Cross-domain, Research, Memory)
+- **Complete WoT execution traces** showing how queries are routed through specialists
+- **Performance metrics** including latency, verification scores, and domain usage
+- **Structured query files** organized by domain for easy analysis
+
+### Load the Dataset
+
+```python
+from datasets import load_dataset
+
+# Load benchmark results
+dataset = load_dataset("Abd0r/anm-v0-benchmark")
+
+# Or download specific files
+from huggingface_hub import hf_hub_download
+import json
+
+math_queries = json.load(open(hf_hub_download(
+    repo_id="Abd0r/anm-v0-benchmark",
+    filename="queries/math.json",
+    repo_type="dataset"
+)))
+```
+
+---
+
 ## Quick Links
 
 - [GitHub Repository](https://github.com/ra2157218-boop/Artificial-Neural-Mesh-V0)
 - [Release v0.1.0](https://github.com/ra2157218-boop/Artificial-Neural-Mesh-V0/releases/tag/v0.1.0)
 - [DOI: 10.5281/zenodo.18112435](https://zenodo.org/records/18112435)
+- [HuggingFace Dataset](https://huggingface.co/datasets/Abd0r/anm-v0-benchmark)
 
 ---
 
